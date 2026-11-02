@@ -1,3 +1,52 @@
 {
-  "archives": []
+  "archives": [
+    {
+      "file": "wallpapers-2026-11-02.zip",
+      "createdAt": "2026-11-02",
+      "images": [
+        {
+          "id": "us-3lSdgBnv9ag",
+          "source": "unsplash",
+          "title": "The North America Nebula glowing with orange and grey gas clouds among scattered stars",
+          "url": "https://images.unsplash.com/photo-1790523069334-8cc3d26605f7?ixid=M3wxMDkzOTQwfDB8MXx0b3BpY3x8Ym84alFLVGFFMFl8fHx8fDJ8fDE3OTEyNDE2NTl8&ixlib=rb-4.1.0&w=2560&q=82&fm=jpg&fit=max",
+          "width": 2560,
+          "height": 1765,
+          "author": "wallace Henry",
+          "authorUrl": "https://unsplash.com/@ghostdogg187?utm_source=extreme&utm_medium=referral",
+          "license": "Unsplash License",
+          "licenseUrl": "https://unsplash.com/license",
+          "page": "https://unsplash.com/photos/north-america-nebula-with-gas-clouds-3lSdgBnv9ag?utm_source=extreme&utm_medium=referral",
+          "addedAt": "2026-10-05"
+        },
+        {
+          "id": "wm-105559307",
+          "source": "wikimedia",
+          "title": "File:Dülmen, Rorup, NSG Roruper Holz -- 2021 -- 8187-91.jpg",
+          "url": "https://github.com/chimd715/extreme-wallpapers/releases/download/library/wm-105559307.jpg",
+          "width": 2560,
+          "height": 1707,
+          "bytes": 1314513,
+          "author": "Dietmar Rabich",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Rorup,_NSG_Roruper_Holz_--_2021_--_8187-91.jpg",
+          "addedAt": "2026-10-05"
+        },
+        {
+          "id": "wm-110894397",
+          "source": "wikimedia",
+          "title": "File:National road 970 and river Teno near Gistugurra, Utsjoki, Lapland, Finland, 2021 September.jpg",
+          "url": "https://github.com/chimd715/extreme-wallpapers/releases/download/library/wm-110894397.jpg",
+          "width": 2560,
+          "height": 1693,
+          "bytes": 1424676,
+          "author": "Ximonic (Simo Räsänen)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:National_road_970_and_river_Teno_near_Gistugurra,_Utsjoki,_Lapland,_Finland,_2021_September.jpg",
+          "addedAt": "2026-10-05"
+        }
+      ]
+    }
+  ]
 }
