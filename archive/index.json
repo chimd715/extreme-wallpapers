@@ -165,6 +165,124 @@
           "addedAt": "2026-10-05"
         }
       ]
+    },
+    {
+      "file": "wallpapers-2026-11-16.zip",
+      "createdAt": "2026-11-16",
+      "images": [
+        {
+          "id": "wm-38618923",
+          "source": "wikimedia",
+          "title": "File:Seljalandsfoss, Suðurland, Islandia, 2014-08-16, DD 201-203 HDR.JPG",
+          "url": "https://github.com/chimd715/extreme-wallpapers/releases/download/library/wm-38618923.jpg",
+          "width": 2560,
+          "height": 1649,
+          "bytes": 852702,
+          "author": "Diego Delso",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Seljalandsfoss,_Su%C3%B0urland,_Islandia,_2014-08-16,_DD_201-203_HDR.JPG",
+          "addedAt": "2026-10-05"
+        },
+        {
+          "id": "wm-40283886",
+          "source": "wikimedia",
+          "title": "File:Dolina Baryczy 1.jpg",
+          "url": "https://github.com/chimd715/extreme-wallpapers/releases/download/library/wm-40283886.jpg",
+          "width": 2560,
+          "height": 1709,
+          "bytes": 285061,
+          "author": "Bartosz Dworski",
+          "license": "CC BY-SA 3.0 pl",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+          "page": "https://commons.wikimedia.org/wiki/File:Dolina_Baryczy_1.jpg",
+          "addedAt": "2026-10-05"
+        },
+        {
+          "id": "wm-41011032",
+          "source": "wikimedia",
+          "title": "File:Spechtensee gegen Westen 01.JPG",
+          "url": "https://github.com/chimd715/extreme-wallpapers/releases/download/library/wm-41011032.jpg",
+          "width": 2560,
+          "height": 1707,
+          "bytes": 739893,
+          "author": "Uoaei1",
+          "license": "CC BY-SA 3.0 at",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+          "page": "https://commons.wikimedia.org/wiki/File:Spechtensee_gegen_Westen_01.JPG",
+          "addedAt": "2026-10-05"
+        },
+        {
+          "id": "wm-44218653",
+          "source": "wikimedia",
+          "title": "File:2015 Spullersee im Lechquellengebirge.jpg",
+          "url": "https://github.com/chimd715/extreme-wallpapers/releases/download/library/wm-44218653.jpg",
+          "width": 2560,
+          "height": 1417,
+          "bytes": 763884,
+          "author": "Böhringer",
+          "license": "CC BY-SA 3.0 at",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+          "page": "https://commons.wikimedia.org/wiki/File:2015_Spullersee_im_Lechquellengebirge.jpg",
+          "addedAt": "2026-10-05"
+        },
+        {
+          "id": "wm-46685232",
+          "source": "wikimedia",
+          "title": "File:Odles da Seceda da duman tl nibl Gherdëina.jpg",
+          "url": "https://github.com/chimd715/extreme-wallpapers/releases/download/library/wm-46685232.jpg",
+          "width": 2560,
+          "height": 1709,
+          "bytes": 600859,
+          "author": "Wolfgang Moroder",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Odles_da_Seceda_da_duman_tl_nibl_Gherd%C3%ABina.jpg",
+          "addedAt": "2026-10-05"
+        },
+        {
+          "id": "wm-47617647",
+          "source": "wikimedia",
+          "title": "File:Salar de Uyuni, Bolivia, 2016-02-04, DD 10-12 HDR.JPG",
+          "url": "https://github.com/chimd715/extreme-wallpapers/releases/download/library/wm-47617647.jpg",
+          "width": 2560,
+          "height": 1440,
+          "bytes": 378780,
+          "author": "Diego Delso",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni,_Bolivia,_2016-02-04,_DD_10-12_HDR.JPG",
+          "addedAt": "2026-10-05"
+        },
+        {
+          "id": "wm-58558810",
+          "source": "wikimedia",
+          "title": "File:Aurora amazônica no Lago do Cuniã.jpg",
+          "url": "https://github.com/chimd715/extreme-wallpapers/releases/download/library/wm-58558810.jpg",
+          "width": 2560,
+          "height": 1491,
+          "bytes": 329872,
+          "author": "RodrigoErse",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Aurora_amaz%C3%B4nica_no_Lago_do_Cuni%C3%A3.jpg",
+          "addedAt": "2026-10-05"
+        },
+        {
+          "id": "wm-64777520",
+          "source": "wikimedia",
+          "title": "File:Lake Tekapo 01.jpg",
+          "url": "https://github.com/chimd715/extreme-wallpapers/releases/download/library/wm-64777520.jpg",
+          "width": 2560,
+          "height": 1617,
+          "bytes": 1255145,
+          "author": "Krzysztof Golik",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Lake_Tekapo_01.jpg",
+          "addedAt": "2026-10-05"
+        }
+      ]
     }
   ]
 }
