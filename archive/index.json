@@ -755,6 +755,124 @@
           "addedAt": "2026-10-26"
         }
       ]
+    },
+    {
+      "file": "wallpapers-2026-12-21.zip",
+      "createdAt": "2026-12-21",
+      "images": [
+        {
+          "id": "wm-54842550",
+          "source": "wikimedia",
+          "title": "File:Wandeltocht rond Lago di Pian Palù (1800 m). in het Nationaal park Stelvio (Italië) 46.jpg",
+          "url": "https://github.com/chimd715/extreme-wallpapers/releases/download/library/wm-54842550.jpg",
+          "width": 2560,
+          "height": 1579,
+          "bytes": 954754,
+          "author": "Agnes Monkelbaan",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Wandeltocht_rond_Lago_di_Pian_Pal%C3%B9_(1800_m)._in_het_Nationaal_park_Stelvio_(Itali%C3%AB)_46.jpg",
+          "addedAt": "2026-10-26"
+        },
+        {
+          "id": "wm-76567634",
+          "source": "wikimedia",
+          "title": "File:Silver Lake Mammoth September 2016 001.jpg",
+          "url": "https://github.com/chimd715/extreme-wallpapers/releases/download/library/wm-76567634.jpg",
+          "width": 2560,
+          "height": 1707,
+          "bytes": 753346,
+          "author": "King of Hearts",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Silver_Lake_Mammoth_September_2016_001.jpg",
+          "addedAt": "2026-10-26"
+        },
+        {
+          "id": "wm-82798451",
+          "source": "wikimedia",
+          "title": "File:Lake Mystery, Canterbury, New Zealand 05.jpg",
+          "url": "https://github.com/chimd715/extreme-wallpapers/releases/download/library/wm-82798451.jpg",
+          "width": 2560,
+          "height": 1440,
+          "bytes": 732031,
+          "author": "Michal Klajban",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Lake_Mystery,_Canterbury,_New_Zealand_05.jpg",
+          "addedAt": "2026-10-26"
+        },
+        {
+          "id": "wm-92540627",
+          "source": "wikimedia",
+          "title": "File:Área de Proteção Ambiental da Baleia Franca Claudio Seelig (13).jpg",
+          "url": "https://github.com/chimd715/extreme-wallpapers/releases/download/library/wm-92540627.jpg",
+          "width": 2560,
+          "height": 1707,
+          "bytes": 695563,
+          "author": "Ctseelig",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:%C3%81rea_de_Prote%C3%A7%C3%A3o_Ambiental_da_Baleia_Franca_Claudio_Seelig_(13).jpg",
+          "addedAt": "2026-10-26"
+        },
+        {
+          "id": "us-ULkdHbkUu7A",
+          "source": "unsplash",
+          "title": "Rocky sea stacks along a sandy beach under a warm orange sky in San Francisco",
+          "url": "https://images.unsplash.com/photo-1790807064476-80ac10d7d34f?ixid=M3wxMDkzOTQwfDB8MXx0b3BpY3x8Ym84alFLVGFFMFl8fHx8fDJ8fDE3OTM1OTI0NzZ8&ixlib=rb-4.1.0&w=2560&q=82&fm=jpg&fit=max",
+          "width": 2560,
+          "height": 1707,
+          "author": "Kellen Riggin",
+          "authorUrl": "https://unsplash.com/@kalaniparker?utm_source=extreme&utm_medium=referral",
+          "license": "Unsplash License",
+          "licenseUrl": "https://unsplash.com/license",
+          "page": "https://unsplash.com/photos/sea-stacks-along-sandy-san-francisco-beach-ULkdHbkUu7A?utm_source=extreme&utm_medium=referral",
+          "addedAt": "2026-11-02"
+        },
+        {
+          "id": "us-rj1IGpHcIc0",
+          "source": "unsplash",
+          "title": "Mount Fuji rising above a lake with pink cosmos flowers in the foreground",
+          "url": "https://images.unsplash.com/photo-1791313779146-f1b991068700?ixid=M3wxMDkzOTQwfDB8MXx0b3BpY3x8Ym84alFLVGFFMFl8fHx8fDJ8fDE3OTM1OTI0NzZ8&ixlib=rb-4.1.0&w=2560&q=82&fm=jpg&fit=max",
+          "width": 2560,
+          "height": 1708,
+          "author": "Daniel Seßler",
+          "authorUrl": "https://unsplash.com/@danielsessler?utm_source=extreme&utm_medium=referral",
+          "license": "Unsplash License",
+          "licenseUrl": "https://unsplash.com/license",
+          "page": "https://unsplash.com/photos/mount-fuji-and-cosmos-flowers-rj1IGpHcIc0?utm_source=extreme&utm_medium=referral",
+          "addedAt": "2026-11-02"
+        },
+        {
+          "id": "wm-151297828",
+          "source": "wikimedia",
+          "title": "File:Vandans Lünersee Vogelperspektive W.jpg",
+          "url": "https://github.com/chimd715/extreme-wallpapers/releases/download/library/wm-151297828.jpg",
+          "width": 2560,
+          "height": 1707,
+          "bytes": 1444484,
+          "author": "Herbert Heim",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Vandans_L%C3%BCnersee_Vogelperspektive_W.jpg",
+          "addedAt": "2026-11-02"
+        },
+        {
+          "id": "wm-176072820",
+          "source": "wikimedia",
+          "title": "File:Panixersee (Lag da Pigniu) boven Andiast. 26-09-2025. (d.j.b.) 14.jpg",
+          "url": "https://github.com/chimd715/extreme-wallpapers/releases/download/library/wm-176072820.jpg",
+          "width": 2560,
+          "height": 1760,
+          "bytes": 1033529,
+          "author": "Dominicus Johannes Bergsma",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Panixersee_(Lag_da_Pigniu)_boven_Andiast._26-09-2025._(d.j.b.)_14.jpg",
+          "addedAt": "2026-11-02"
+        }
+      ]
     }
   ]
 }
